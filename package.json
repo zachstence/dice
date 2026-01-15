@@ -23,7 +23,7 @@
 		"@storybook/addon-svelte-csf": "^5.0.4",
 		"@storybook/sveltekit": "^9.0.13",
 		"@sveltejs/adapter-auto": "^6.0.0",
-		"@sveltejs/kit": "^2.16.0",
+		"@sveltejs/kit": "^2.49.5",
 		"@sveltejs/vite-plugin-svelte": "^5.0.0",
 		"@tailwindcss/vite": "^4.0.0",
 		"@types/node": "^22",
